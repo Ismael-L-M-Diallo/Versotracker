@@ -28,11 +28,14 @@ def extractionCentrale():
     lst3=[]
 
     options = uc.ChromeOptions()
+    options.add_argument('--headless=new')
+
 
     driver = uc.Chrome(
         options=options,
         browser_executable_path="/usr/bin/chromium",
-        version_main=154 
+        version_main=156 ,
+        headless= True
     )
 
     driver.get(url1)
@@ -113,11 +116,14 @@ def extractionLBC():
 
 
     options2 = uc.ChromeOptions() 
+    options2.add_argument('--headless=new')
+
 
     driver2 = uc.Chrome(
         options=options2,
         browser_executable_path="/usr/bin/chromium",
-        version_main=154  # Aligne le driver sur la version 154 de ton Chromium
+        version_main=156,
+        headless= True
     )
 
 
@@ -205,11 +211,13 @@ def extractionAutoscout():
     lst6=[]
 
     options3= uc.ChromeOptions()
+    options3.add_argument('--headless=new')
 
     driver3= uc.Chrome(
         options= options3,
         browser_executable_path="/usr/bin/chromium",
-        version_main=154
+        version_main=156,
+        headless=True
     )
 
     driver3.get(url4)
